@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+  <symbol id="website" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></symbol>
+  <symbol id="edit" viewBox="0 0 24 24"><path d="m16 4 4 4M3 21l5-1L21 7q1-1 0-2l-2-2q-1-1-2 0L4 16z"/></symbol>
+  <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+  <symbol id="discord" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M5 4 9 3l1 2h4l1-2 4 1c3 4 4 8 4 14l-6 3-1.5-2.5 2.5-1.8C14 18.3 10 18.3 6 16.7l2.5 1.8L7 21l-6-3C1 12 2 8 5 4m3 6a2 2.6 0 1 0 .01 0m8 0a2 2.6 0 1 0 .01 0"/></symbol>
+</svg>

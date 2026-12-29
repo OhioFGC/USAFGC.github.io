@@ -1,0 +1,5 @@
+url: https://usafgc.com
+title: Find Fighting Game Locals & FGC Discords by State | USAFGC
+description: Find your local fighting game community in the United States. Browse regional FGC websites, Discord servers and tournament resources by state.
+repo: https://github.com/OhioFGC/USAFGC.github.io
+exclude: [README.md, CONTRIBUTING.md, LICENSE]

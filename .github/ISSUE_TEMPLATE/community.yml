@@ -1,0 +1,25 @@
+name: Add or correct a community
+description: Suggest a local FGC, update a listing or report a broken link.
+title: "[Directory] "
+body:
+  - type: input
+    id: state
+    attributes:
+      label: State or territory
+      placeholder: Ohio
+    validations:
+      required: true
+  - type: input
+    id: community
+    attributes:
+      label: Community name and area
+      placeholder: Columbus FGC — Columbus, OH
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Public links or correction
+      description: Include the website, permanent Discord invite or social profile. For a broken link, tell us which one. Never post private contact details.
+    validations:
+      required: true

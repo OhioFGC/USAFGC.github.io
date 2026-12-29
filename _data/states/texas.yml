@@ -1,0 +1,15 @@
+name: Texas
+code: TX
+
+communities:
+  - name: Austin FGC
+    website: https://www.austinfgc.com
+    discord: https://discord.gg/qsEhUZADAf
+  - name: Houston FGC
+    website: https://houstonfgc.com/
+  - name: San Antonio FGC
+    discord: https://discord.gg/SanAntonioFGC
+    twitter: https://twitter.com/SanAntonioFGC
+    facebook: https://www.facebook.com/groups/SanAntonioFGC
+  - name: West Texas FGC
+    discord: https://discord.com/invite/hUn2WMxYgK

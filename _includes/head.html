@@ -1,0 +1,50 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title | escape }}</title>
+<meta name="description" content="{{ site.description | escape }}">
+<link rel="canonical" href="{{ site.url }}/">
+<link rel="icon" href="/images/mark.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="/static/fonts/barlow-condensed.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/main.css">
+<meta name="theme-color" content="#0c1933">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ site.url }}/">
+<meta property="og:title" content="{{ site.title | escape }}">
+<meta property="og:description" content="{{ site.description | escape }}">
+<meta property="og:image" content="{{ site.url }}/images/share.png">
+<meta property="og:image:alt" content="USAFGC — Find your local fighting game community">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@usafgc">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "url": "{{ site.url }}/",
+  "name": {{ site.title | jsonify }},
+  "description": {{ site.description | jsonify }},
+  "isPartOf": {"@type":"WebSite", "name":"USAFGC", "url":"{{ site.url }}/"},
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+    {% assign position = 0 %}
+    {% for pair in states %}
+      {% assign region = pair[1] %}
+      {% if region.communities.size > 0 %}
+        {% if position > 0 %},{% endif %}{% assign position = position | plus: 1 %}
+        {"@type":"ListItem", "position":{{ position }}, "name":{{ region.name | append: ' fighting game communities' | jsonify }}, "url":"{{ site.url }}/#{{ region.code }}"}
+      {% endif %}
+    {% endfor %}
+    ]
+  }
+}
+</script>
+{% if jekyll.environment == 'production' %}
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4XR3G413W8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4XR3G413W8');
+</script>
+{% endif %}
+<script src="/index.js" defer></script>

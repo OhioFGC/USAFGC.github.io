@@ -1,0 +1,16 @@
+<div class="group">
+  <h4>{{ group.name | escape }}</h4>
+  {% if group.description %}<p>{{ group.description | escape }}</p>{% endif %}
+  <div class="links">
+    {% for platform in site.data.platforms %}
+      {% assign key = platform[0] %}
+      {% assign link = group[key] %}
+      {% if link %}
+        <a class="{{ platform[0] }}" href="{{ link | escape }}">
+          <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#{% if platform[0] == 'website' or platform[0] == 'discord' %}{{ platform[0] }}{% else %}external{% endif %}"/></svg>
+          <span class="sr">{{ group.name | escape }} </span>{{ platform[1] }}
+        </a>
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>

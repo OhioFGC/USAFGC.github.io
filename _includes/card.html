@@ -1,0 +1,20 @@
+<article class="card" id="{{ state.code }}">
+  <div class="card-head">
+    <svg class="shape" aria-hidden="true"><use href="/images/states.svg#{{ state.code }}"/></svg>
+    <h3><a href="#{{ state.code }}">{{ state.name }}<span class="sr"> fighting game communities</span></a></h3>
+    <span class="code">{{ state.code }}</span>
+  </div>
+  {% assign group = state.communities.first %}
+  {% include group.html %}
+  {% if state.communities.size > 1 %}
+    <details>
+      <summary><span class="more">+ {{ state.communities.size | minus: 1 }} more</span><span class="less">− Show fewer</span><span class="sr"> in {{ state.name }}</span></summary>
+      {% for group in state.communities offset:1 %}
+        {% include group.html %}
+      {% endfor %}
+    </details>
+  {% endif %}
+  <a class="edit" href="{{ site.repo }}/edit/main/_data/states/{{ pair[0] }}.yml" aria-label="Edit {{ state.name }} on GitHub" title="Edit on GitHub">
+    <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#edit"/></svg>
+  </a>
+</article>

@@ -1,682 +1,90 @@
-<!DOCTYPE html>
+---
+layout: none
+---
+{% assign states = site.data.states | sort %}
+{% assign submit_url = site.repo | append: '/issues/new?template=community.yml' %}
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Resources to find offline fighting game events throughout the USA">
-
-    <title>USA Fighting Game Community</title>
-    <link rel="icon" href="static/img/favicon.png">
-    <!-- Bootstrap core CSS -->
-    <link href="static/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Custom CSS -->
-    <link href="static/css/scrolling-nav.css" rel="stylesheet">
-    <link href="static/css/custom.css" rel="stylesheet">
-
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:site" content="@usafgc" />
-    <meta name="twitter:title" content="USA Fighting Game Community" />
-    <meta name="twitter:description" content="Resources to find offline and online fighting game events and connect with players throughout the United States of America." />
-
-    <meta property="og:url" content="https://usafgc.com" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="USA Fighting Game Community" />
-    <meta property="og:description" content="Resources to find offline and online fighting game events and connect with players throughout the United States of America." />
-
-    <link rel="stylesheet" href="./static/main.css">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4XR3G413W8"></script>
-    <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-4XR3G413W8');
-    </script>
+  {% include head.html %}
 </head>
-
-<body>
-    <header class="bg-primary text-white mb-4">
-        <div class="container text-center p-4">
-            <h1>Welcome to the USA Fighting Game Community</h1>
-            <p class="lead">Resources to find offline and online fighting game events and connect with players from around the United States of America.</p>
-        </div>
-    </header>
-    <div class="container-fluid">
-        <div class="container">
-            <div class="row mb-5">
-                <div class="col-lg-4 mx-auto">
-                    <select id="section-select" class="form-select" aria-label="Default select example">
-                        <option value="AL">Alabama</option>
-                        <option value="AK">Alaska</option>
-                        <option value="AZ">Arizona</option>
-                        <option value="AR">Arkansas</option>
-                        <option value="CA">California</option>
-                        <option value="CO">Colorado</option>
-                        <option value="CT">Connecticut</option>
-                        <option value="DE">Delaware</option>
-                        <option value="DC">District Of Columbia</option>
-                        <option value="FL">Florida</option>
-                        <option value="GA">Georgia</option>
-                        <option value="HI">Hawaii</option>
-                        <option value="ID">Idaho</option>
-                        <option value="IL">Illinois</option>
-                        <option value="IN">Indiana</option>
-                        <option value="IA">Iowa</option>
-                        <option value="KS">Kansas</option>
-                        <option value="KY">Kentucky</option>
-                        <option value="LA">Louisiana</option>
-                        <option value="ME">Maine</option>
-                        <option value="MD">Maryland</option>
-                        <option value="MA">Massachusetts</option>
-                        <option value="MI">Michigan</option>
-                        <option value="MN">Minnesota</option>
-                        <option value="MS">Mississippi</option>
-                        <option value="MO">Missouri</option>
-                        <option value="MT">Montana</option>
-                        <option value="NE">Nebraska</option>
-                        <option value="NV">Nevada</option>
-                        <option value="NH">New Hampshire</option>
-                        <option value="NJ">New Jersey</option>
-                        <option value="NM">New Mexico</option>
-                        <option value="NY">New York</option>
-                        <option value="NC">North Carolina</option>
-                        <option value="ND">North Dakota</option>
-                        <option value="OH">Ohio</option>
-                        <option value="OK">Oklahoma</option>
-                        <option value="OR">Oregon</option>
-                        <option value="PA">Pennsylvania</option>
-                        <option value="PR">Puerto Rico</option>
-                        <option value="RI">Rhode Island</option>
-                        <option value="SC">South Carolina</option>
-                        <option value="SD">South Dakota</option>
-                        <option value="TN">Tennessee</option>
-                        <option value="TX">Texas</option>
-                        <option value="UT">Utah</option>
-                        <option value="VT">Vermont</option>
-                        <option value="VA">Virginia</option>
-                        <option value="WA">Washington</option>
-                        <option value="WV">West Virginia</option>
-                        <option value="WI">Wisconsin</option>
-                        <option value="WY">Wyoming</option>
-                    </select>
-                </div>
-            </div>
-        </div>
-        <div class="row mb-5">
-            <div class="col-lg-12 col-md-12">
-                <div class="container">
-                    <div class="row" data-masonry='{"percentPosition": true }'>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="AL">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3 fs-3">Alabama</h2>
-                                    <p>Nothing Here Yet</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="AK">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Alaska</h2>
-                                    <p>Nothing Here Yet</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="AZ">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Arizona</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://azfgc.info" target="blank">Arizona FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="AR">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Arkansas</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <p>Nothing Here Yet</p>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="CA">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">California</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://fgcatucla.com/" target="blank">UCLA FGC Website</a></li>
-                                        <li class="list-group-item"><a href="https://www.socaltekkenlocals.com/" target="blank">SoCal Tekken Locals</a></li>
-                                        <li class="list-group-item"><a href="https://discord.gg/vsUhG4b5V4" target="blank">Norcal Anime FGC</a></li>
-                                        <li class="list-group-item"><a href="https://discord.gg/ycsfmNKxgJ" target="blank">Norcal Street Fighter</a></li>
-                                        <li class="list-group-item"><a href="https://discord.gg/zA9UcPvdYH" target="blank">Fighting Games at UC Berkeley</a></li>
-                                        <li class="list-group-item"><a href="https://socalfgc.net" target="blank">Socal FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="CO">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Colorado</h2>
-                                    <p>Nothing Here Yet</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="CT">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Connecticut</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="http://nefgc.com/" target="blank">New England FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="DE">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Delaware</h2>
-                                    <p>Nothing Here Yet</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="DC">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">District Of Columbia</h2>
-                                        <li class="list-group-item"><a href="https://discord.com/invite/KnEcfFQ5AS" target="blank">DMV FGC Discord</a></li>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="FL">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Florida</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://www.facebook.com/groups/523421757701605/" target="blank">South Florida FGC Facebook</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="GA">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Georgia</h2>
-                                    <p>Nothing Here Yet</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="HI">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Hawaii</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://discord.gg/808fgc" target="blank">808 Hawaii FGC Discord</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="ID">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Idaho</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://discord.gg/mB2XYCnhyt" target="blank">Boise FGC Discord</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="IL">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Illinois</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://illinoisfgc.com/" target="blank">Illinois FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="IN">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Indiana</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://indianafgc.com/" target="blank">Indiana FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="IA">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Iowa</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="http://iowafgc.com/" target="blank">Iowa FGC Website</a></li>
-                                        <li class="list-group-item"><a href="https://discord.gg/BpcP5jShJy" target="blank">Iowa FGC Discord</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="KS">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Kansas</h2>
-                                    <p>Nothing Here Yet</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="KY">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Kentucky</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://fgckentucky.com" target="blank">Kentucky FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="LA">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Louisiana</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://discord.gg/KZaM3m9" target="blank">Louisiana FGC Discord</a></li>
-                                        <li class="list-group-item"><a href="https://www.facebook.com/groups/LouisianaFGC" target="blank">Louisianna FGC Facebook</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="ME">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Maine</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="http://nefgc.com/" target="blank">New England FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="MD">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Maryland</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://discord.com/invite/KnEcfFQ5AS" target="blank">DMV FGC Discord</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="MA">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Massachusetts</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="http://nefgc.com/" target="blank">New England FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="MI">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Michigan</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://bsky.app/profile/michiganfgc.bsky.social" target="blank">Michigan FGC Bluesky</a></li>
-                                        <li class="list-group-item"><a href="https://michiganfgc.com/" target="blank">Michigan FGC Website</a></li>
-                                    </ul>
-                                 </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="MN">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Minnesota</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://runthemix.org/" target="blank">Twin Cities FGC Website</a></li>
-                                        <li class="list-group-item"><a href="https://discord.gg/uzUa5zgtFg/" target="blank">Twin Cities FGC Discord</a></li>
-                                        <li class="list-group-item"><a href="https://discord.gg/SceRhBhM/" target="blank">Minnesota FGC Discord</a></li>
-                                        <li class="list-group-item"><a href="https://runthemix.com/" target="blank">Minneapolis FGC Website</a></li>
-
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="MS">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Mississippi</h2>
-                                    <p>Nothing Here Yet</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="MO">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Missouri</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://twitter.com/kansascityfgc" target="blank">Kansas City FGC Twitter</a></li>
-                                        <li class="list-group-item"><a href="https://discord.com/invite/Sz2xy7HfKP" target="blank">Kansas City FGC Discord</a></li>
-                                        <li class="list-group-item"><a href="https://www.facebook.com/groups/kcfgc" target="blank">Kansas City FGC Facebook</a></li>
-                                        <li class="list-group-item"><a href="https://stlfgc.com/" target="blank">St. Louis FGC Website</a></li>
-                                        <li class="list-group-item"><a href="https://twitter.com/stlfgc" target="blank">St. Louis FGC Twitter</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="MT">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Montana</h2>
-                                    <p>Nothing Here Yet</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="NE">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Nebraska</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://discord.gg/Z3szXS3dF2" target="blank">Nebraska FGC Discord</a></li>
-                                        <li class="list-group-item"><a href="https://twitter.com/NebraskaFGC" target="blank">Nebraska FGC Twitter</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="NV">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Nevada</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://discord.gg/2xsw2RUwNF" target="blank">Reno FGC Discord</a></li>
-                                        <li class="list-group-item"><a href="https://discord.com/invite/knwke9yjAN" target="blank">Las Vegas FGC Discord</a></li>
-                                        <li class="list-group-item"><a href="https://fgc.vegas/" target="blank">Vegas FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="NH">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">New Hampshire</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="http://nefgc.com/" target="blank">New England FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="NJ">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">New Jersey</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://discord.com/invite/5xdFz89pwF" target="blank">New Jersey FGC Discord</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="NM">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">New Mexico</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://newmexicofgc.com/" target="blank">New Mexico FGC Website</a></li>
-                                        <li class="list-group-item"><a href="https://discord.gg/SRjxwAqvvx" target="blank">New Mexico Discord</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="NY">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">New York</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="http://discord.gg/QcX7WmCcxK" target="blank">Buffalo Discord</a></li>
-                                        <li class="list-group-item"><a href="https://nycfgc.gg" target="blank">New York FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="NC">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">North Carolina</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://ncfgc.org/" target="blank">North Carolina FGC Website</a></li>
-                                        <li class="list-group-item"><a href="http://discord.gg/w6M5EDYshF" target="blank">North Carolina Discord</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="ND">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">North Dakota</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://linktr.ee/fargofgc" target="blank">Fargo fGC Linktree</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="OH">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Ohio</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://ohiofgc.com" target="blank">Ohio FGC Website</a></li>
-                                        <li class="list-group-item"><a href="https://discord.gg/Kw5DRVWU9R" target="blank">Ohio FGC Discord</a></li>
-                                        <li class="list-group-item"><a href="https://twitch.tv/ohiofgc" target="blank">Ohio FGC Twitch</a></li>
-                                        <li class="list-group-item"><a href="https://bsky.app/profile/ohiofgc.com" target="blank">Ohio FGC Bluesky</a></li>
-                                        <li class="list-group-item"><a href="https://twitter.com/ohiofgc" target="blank">Ohio FGC Twitter</a></li>
-                                        <li class="list-group-item"><a href="https://www.facebook.com/groups/ohfgc" target="blank">Ohio FGC Facebook</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="OK">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Oklahoma</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://okfgc.com" target="blank">Oklahoma FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="OR">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Oregon</h2>
-                                    <p>Nothing Here Yet</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="PA">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Pennsylvania</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://pennfgc.com/" target="blank">Pennsylvania FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="PR">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Puerto Rico</h2>
-                                    <p>Nothing Here Yet</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="RI">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Rhode Island</h2>
-                                    <p>Nothing Here Yet</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="SC">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">South Carolina</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://scfgc.org/" target="blank">South Carolina FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="SD">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">South Dakota</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://discord.gg/NpJVvengMe" target="blank">South Dakota FGC Discord</a></li>
-                                        <li class="list-group-item"><a href="https://southdakotafgc.com/" target="blank">South Dakota FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="TN">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Tennessee</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://tennfgc.com/" target="blank">Tennessee FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="TX">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Texas</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://discord.gg/qsEhUZADAf" target="blank">Austin FGC Discord</a></li>
-                                        <li class="list-group-item"><a href="www.austinfgc.com" target="blank">Austin FGC Website</a></li>
-                                        <li class="list-group-item"><a href="https://houstonfgc.com/" target="blank">Houston FGC Website</a></li>
-                                        <li class="list-group-item"><a href="http://discord.gg/SanAntonioFGC" target="blank">San Antonio FGC Discord</a></li>
-                                        <li class="list-group-item"><a href="https://twitter.com/SanAntonioFGC" target="blank">San Antonio FGC Twitter</a></li>
-                                        <li class="list-group-item"><a href="https://www.facebook.com/groups/SanAntonioFGC" target="blank">San Antonio FGC Facebook</a></li>
-                                        <li class="list-group-item"><a href="https://discord.com/invite/hUn2WMxYgK" target="blank">West Texas FGC Discord</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="UT">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Utah</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://getgoodfgc.com/" target="blank">Get Good FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="VT">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Vermont</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="http://nefgc.com/" target="blank">New England FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="VA">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Virginia</h2>
-                                        <li class="list-group-item"><a href="https://discord.com/invite/KnEcfFQ5AS" target="blank">DMV FGC Discord</a></li>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="WA">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Washington</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://www.washingtonfgc.com/" target="blank">Washington FGC Website</a></li>
-                                        <li class="list-group-item"><a href="https://discord.gg/U5Eua6VPqK" target="blank">PNW Airdashers Discord</a></li>
-                                        <li class="list-group-item"><a href="https://www.spokanefgc.com" target="blank">Spokane FGC Website</a></li>
-                                        <li class="list-group-item"><a href="https://discord.gg/gZPP4v2p3j" target="blank">Pullman FGC Discord</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="WV">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">West Virginia</h2>
-                                    <p>Nothing Here Yet</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="WI">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Wisconsin</h2>
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"><a href="https://wisconsinfgc.com" target="blank">Wisconsin FGC Website</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 col-lg-4 mb-4">
-                            <div class="card" id="WY">
-                                <div class="card-body">
-                                    <h2 class="card-title fs-3">Wyoming</h2>
-                                    <p>Nothing Here Yet</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+<body id="top">
+  <a class="skip" href="#directory">Skip to directory</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="USAFGC home"><img src="/images/mark.svg" alt="" width="42" height="42">USA<span>FGC</span></a>
+      <nav aria-label="Main">
+        <a href="#directory">Directory</a>
+        <a href="#faq">New to the FGC?</a>
+        <a href="#resources">Resources</a>
+      </nav>
+      <a class="action" href="{{ submit_url }}"><span aria-hidden="true">＋</span> Add a community</a>
     </div>
-    <div class="container">
-        <div class="row">
-            <div class="col-sm-12 mb-5">
-                <h2>Resources</h2>
-                <ul>
-                    <li><a href="https://supercombo.gg/2023/04/22/you-should-start-a-website-for-your-local-fgc-and-heres-how/" target="blank">SuperCombo Article On Making an Easy Website For Your State</a></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1rJdulqidZY_Cdw1S30aLXMFWzttaelxIKyaK-_uZbuc/edit#gid=0" target="blank">FGC Locals Spreadsheet by UltraDavid</a></li>
-                    <li><a href="https://hadofinder.netlify.app/" target="blank">HadoFinder by UmbraRuby</a></li>
-                </ul>
-            </div>
-            <div class="col-sm-12 mb-5">
-                <h2>Community Projects</h2>
-                <h3 class="fs-4">FGC Radio</h3>
-                <iframe title="FGC Radio" src="https://tunein.com/embed/player/s331675/" style="width:100%; height:100px;" scrolling="no" frameborder="no"></iframe>
-            </div>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <div class="intro">
+          <h1>Find your<br><span>local FGC</span><span class="sr"> — Fighting Game Community</span></h1>
+          <p>Discover fighting game communities, Discord servers and local tournaments across the United States.</p>
         </div>
+        <img class="stick" src="/images/stick.svg" width="660" height="410" alt="">
+      </div>
     </div>
-
-    <!-- Footer -->
-    <footer class="py-5 bg-dark">
-        <div class="container">
-        <p class="m-0 text-center text-white">Created and maintained by <a class="text-white" href="https://bsky.app/profile/cory.ohiofgc.com" target="blank">corjam</a>.</p>
-        <ul class="d-flex justify-content-center gap-3 social-media-icons">
-            <li><a class="social-media-icon-wrapper x-wrapper" href="https://x.com/usafgc" target="blank"><img class="social-media-icon" src="./images/x.png" alt="X logo icon"/></a></li>
-            <li><a class="social-media-icon-wrapper gh-wrapper" href="https://github.com/OhioFGC/USAFGC.github.io" target="blank"><img class="social-media-icon" src="./images/gh.png" alt="Github logo icon"/></a></li>
-            <li><a class="social-media-icon-wrapper bs-wrapper" href="https://bsky.app/profile/usafgc.com" target="blank"><img class="social-media-icon" src="./images/bs.png" alt="Bluesky logo icon"/></a></li>
-        </ul>
-        <br />
-        <p class="m-0 text-center text-white">&copy;USAFGC <span id="copyright"></span></p>
-        <br />
-        <p class="m-0 text-center text-white">PR's are welcome!</p>
+    <section id="directory" class="wrap" aria-labelledby="heading">
+      <div class="tools" role="search" hidden>
+        <label class="search">
+          <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#search"/></svg>
+          <input id="search" type="search" aria-label="Search by state, city or community" placeholder="Search by state, city or community…" autocomplete="off">
+        </label>
+        <label class="picker">
+          <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#pin"/></svg>
+          <select id="state" aria-label="Filter by state or territory">
+            <option value="">All states</option>
+            {% for pair in states %}
+              <option value="{{ pair[1].code }}">{{ pair[1].name }}</option>
+            {% endfor %}
+          </select>
+        </label>
+      </div>
+      <div class="section-title">
+        <h2 id="heading">Community directory</h2>
+        <p role="status" id="count"></p>
+        <button type="button" id="reset" hidden>Clear filters</button>
+      </div>
+      <div class="grid">
+        {% for pair in states %}
+          {% assign state = pair[1] %}
+          {% if state.communities.size > 0 %}
+            {% include card.html %}
+          {% endif %}
+        {% endfor %}
+      </div>
+      <p id="no-results" hidden>No matches. Try a state name or <a href="{{ submit_url }}">suggest a community</a>.</p>
+      <section id="missing">
+        <h3>Help put your state on the map</h3>
+        <p>We don’t have listings for these areas yet. Choose one to submit the first link on GitHub.</p>
+        <div class="links">
+          {% for pair in states %}
+            {% assign state = pair[1] %}
+            {% if state.communities.size == 0 %}
+              <a id="{{ state.code }}" href="{{ submit_url }}&amp;state={{ state.name | url_encode }}">{{ state.name }}</a>
+            {% endif %}
+          {% endfor %}
         </div>
-        <button id="back-to-top" class="back-to-top" aria-label="Back to top"><img src="./images/up-arrow.png"/></button>
-        <!-- /.container -->
-    </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha384-GNFwBvfVxBkLMJpYMOABq3c+d3KnQxudP/mGPkzpZSTYykLBNsZEnG2D9G/X/+7D" crossorigin="anonymous" async></script>
-    <script src="index.js"></script>
+      </section>
+    </section>
+    {% include guide.html %}
+  </main>
+  <footer>
+    <div class="wrap bar">
+      <p>© {{ site.time | date: '%Y' }} USAFGC · Maintained by <a href="https://bsky.app/profile/cory.ohiofgc.com">corjam</a> and <a href="{{ site.repo }}/graphs/contributors">contributors</a></p>
+      <a href="https://bsky.app/profile/usafgc.com">Bluesky</a>
+      <a href="https://x.com/usafgc">X</a>
+      <a href="{{ site.repo }}">GitHub</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <a class="back" href="#top" aria-label="Back to top" hidden>↑</a>
 </body>
+</html>
